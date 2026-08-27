@@ -14,7 +14,7 @@ Citation-first RAG assistant for questions about Russian taxes. The project uses
 - Added an extractive safe mode that returns evidence snippets instead of inventing an answer.
 - Added repeatable unit tests and a small evaluation dataset. Metrics are computed from labelled terms and source presence, not from whether an answer contains a particular word.
 
-The original `RAG_Tax_Consultant.ipynb` is preserved as a legacy demonstration. It is not the recommended entry point for new runs.
+The original notebook is preserved at `legacy/RAG_Tax_Consultant_legacy.ipynb` as a legacy demonstration. It is not the recommended entry point for new runs.
 
 ## Architecture
 
@@ -85,7 +85,7 @@ src/rag_taxbot/
   cli.py          # crawl/ask command-line interface
 tests/             # unit tests for the safety-critical contracts
 eval/              # versioned evaluation questions
-RAG_Tax_Consultant.ipynb  # legacy notebook
+legacy/RAG_Tax_Consultant_legacy.ipynb  # original notebook, preserved for reference
 ```
 
 ## Roadmap
